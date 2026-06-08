@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import plotly.express as px
 
-st.image(r'C:\Users\welcome\Desktop\BSMS1306\streamlit\h.jpg')
+
 st.image('h.jpg')
 st.set_page_config(page_title="Student Performance Dashboard", layout="wide")
 
